@@ -1,0 +1,33 @@
+# Verilog / VHDL sources → LF endings
+*.v     text eol=lf
+*.sv    text eol=lf
+*.vhd   text eol=lf
+*.vhdl  text eol=lf
+
+# Constraint / project files
+*.xdc   text eol=lf
+*.ldc   text eol=lf
+*.pdc   text eol=lf
+*.cfg   text eol=lf
+*.tcl   text eol=lf
+*.xml   text eol=lf
+*.html  text eol=lf
+
+# Logs, configs
+*.log   text eol=lf
+*.ini   text eol=lf
+*.txt   text eol=lf
+
+# Binary files (don’t touch line endings)
+*.bit   binary
+*.bin   binary
+*.jed   binary
+*.lso   binary
+*.xcf   binary
+*.png   binary
+*.jpg   binary
+*.gif   binary
+
+# Auto-detect everything else
+* text=auto
+

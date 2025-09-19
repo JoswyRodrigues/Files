@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="jd5s00" date="2025 06 16 12:35:47" device="LFD2NX-40" device_int="jd5s30" display_module="PLL" display_vendor="latticesemi.com" family="LFD2NX" gen_platform="Radiant" gen_platform_version="2024.2.1.330.0" generator="ipgen" library="module" module="pll" name="pllclk" operation="Industrial" package="CABGA196" package_int="CABGA196" partnumber="LFD2NX-40-7BG196I" source_format="Verilog" speed="7_High-Performance_1.0V" speed_int="10" vendor="latticesemi.com" version="1.9.0">
+ <Package>
+  <File modified="2025 06 16 12:35:47" name="rtl/pllclk_bb.v" type="black_box_verilog"/>
+  <File modified="2025 06 16 12:35:47" name="pllclk.cfg" type="cfg"/>
+  <File modified="2025 06 16 12:35:47" name="misc/pllclk_tmpl.v" type="template_verilog"/>
+  <File modified="2025 06 16 12:35:47" name="misc/pllclk_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2025 06 16 12:35:47" name="rtl/pllclk.v" type="top_level_verilog"/>
+  <File modified="2025 06 16 12:35:47" name="constraints/pllclk.ldc" type="timing_constraints"/>
+  <File modified="2025 06 16 12:35:47" name="testbench/dut_params.v" type="dependency_file"/>
+  <File modified="2025 06 16 12:35:47" name="testbench/dut_inst.v" type="dependency_file"/>
+  <File modified="2025 06 16 12:35:47" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2025 06 16 12:35:47" name="design.xml" type="IP-XACT_design"/>
+  <File modified="2024 10 18 04:36:10" name="testbench/tb_top.v" type="testbench_verilog"/>
+ </Package>
+</RadiantModule>

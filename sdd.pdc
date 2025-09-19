@@ -1,0 +1,2 @@
+ldc_set_port -iobuf {CLAMP=ON} [get_ports clk]
+ldc_set_port -iobuf {SLEWRATE=MED} [get_ports spi_cs]

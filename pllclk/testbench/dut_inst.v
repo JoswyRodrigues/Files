@@ -1,0 +1,2 @@
+    pllclk u_pllclk(.clki_i(clki_i),
+        .clkop_o(clkop_o));
